@@ -14,7 +14,7 @@
     <a href="https://x.com/krishna_jh01" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="x" /></a>
     <a href="mailto:krishnaj@iitbhilai.ac.in" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="mail" /></a>
     <a href="https://krishnaj01.github.io/" target="_blank"><img src="https://img.shields.io/badge/Blogs-12100E?style=for-the-badge&logo=rss&logoColor=white" alt="blogs" /></a>
-    <a href="https://krishnaclicks.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/KrishnaClicks-323330?style=for-the-badge&logo=googlephotos&logoColor=white" alt="photography" /></a>
+    <a href="https://photography.krishnajhanwar.tech/" target="_blank"><img src="https://img.shields.io/badge/KrishnaClicks-323330?style=for-the-badge&logo=googlephotos&logoColor=white" alt="photography" /></a>
     <a href="https://linktr.ee/krishnajhanwar" target="_blank"><img src="https://img.shields.io/badge/Linktree-1DE9B6?style=for-the-badge&logo=linktree&logoColor=white" alt="linktree" /></a>
 </p>
 
@@ -27,7 +27,7 @@
 ## 🧑‍💻 About Me
 
 - 🔭 I build full-stack web apps and love experimenting with **AI / LLM tooling**
-- 📸 When I'm not coding, I'm behind a camera, see [KrishnaClicks](https://krishnaclicks.onrender.com/)
+- 📸 When I'm not coding, I'm behind a camera, see [KrishnaClicks](https://photography.krishnajhanwar.tech/)
 - ⚡ **Fun fact:** I keep admiring my work for days after it's complete, because obviously it's a masterpiece 😂
 - 📫 **Reach me at:** [krishnaj@iitbhilai.ac.in](mailto:krishnaj@iitbhilai.ac.in) · [krishna.jhanwar2005@gmail.com](mailto:krishna.jhanwar2005@gmail.com)
 
