@@ -13,7 +13,6 @@
     <a href="https://www.linkedin.com/in/krishna-jhanwar/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
     <a href="https://x.com/krishna_jh01" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="x" /></a>
     <a href="mailto:krishnaj@iitbhilai.ac.in" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="mail" /></a>
-    <br />
     <a href="https://krishnaj01.github.io/" target="_blank"><img src="https://img.shields.io/badge/Blogs-12100E?style=for-the-badge&logo=rss&logoColor=white" alt="blogs" /></a>
     <a href="https://krishnaclicks.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/KrishnaClicks-323330?style=for-the-badge&logo=googlephotos&logoColor=white" alt="photography" /></a>
     <a href="https://linktr.ee/krishnajhanwar" target="_blank"><img src="https://img.shields.io/badge/Linktree-1DE9B6?style=for-the-badge&logo=linktree&logoColor=white" alt="linktree" /></a>
