@@ -5,33 +5,37 @@
 ![intro_gif](https://capsule-render.vercel.app/api?type=venom&color=0:43cea2,100:185a9d&height=140&section=header&text=Hi%20👋,%20I%20am%20Krishna%20Jhanwar&desc=Driven%20by%20Curiosity%20👀%20and%20Innovation%20🚀&descSize=15&descAlignY=75&fontSize=30&fontColor=ffffff&animation=fadeIn)
 
 <p align="center">
-    <a href="https://www.linkedin.com/in/krishna-jhanwar/" target="_blank">
-        <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff" alt="linkedin" />
-    </a>
-    <a href="mailto:krishnaj@iitbhilai.ac.in" target="_blank">
-        <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="mail" />
-    </a>
-    <a href="https://krishnaj01.github.io/" target="_blank">
-        <img src="https://img.shields.io/badge/My Blogs-12100E?style=for-the-badge&logoColor=white" alt="my blogs" />
-    </a>
-    <a href="https://krishnaclicks.onrender.com/" target="_blank">
-        <img src="https://img.shields.io/badge/KrishnaClicks-%23323330?style=for-the-badge&logo=&logoColor=white" alt="photography page" />
-    </a>
-    <a href="https://linktr.ee/krishnajhanwar" target="_blank">
-        <img src="https://img.shields.io/badge/LinkTree-1de9b6?style=for-the-badge&logo=linktree&logoColor=white" alt="linktree" />
-    </a>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=43CEA2&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Exploring+AI+%26+LLM-powered+apps;Photographer+on+the+side+%F0%9F%93%B8" alt="typing" />
 </p>
 
-<p>
-    <img src="https://komarev.com/ghpvc/?username=krishnaj01&color=blue&abbreviated=true" alt="profile_views"/>
+<p align="center">
+    <a href="https://www.krishnajhanwar.tech/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-43CEA2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="portfolio" /></a>
+    <a href="https://www.linkedin.com/in/krishna-jhanwar/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
+    <a href="https://x.com/krishna_jh01" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="x" /></a>
+    <a href="mailto:krishnaj@iitbhilai.ac.in" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="mail" /></a>
+    <br />
+    <a href="https://krishnaj01.github.io/" target="_blank"><img src="https://img.shields.io/badge/Blogs-12100E?style=for-the-badge&logo=rss&logoColor=white" alt="blogs" /></a>
+    <a href="https://krishnaclicks.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/KrishnaClicks-323330?style=for-the-badge&logo=googlephotos&logoColor=white" alt="photography" /></a>
+    <a href="https://linktr.ee/krishnajhanwar" target="_blank"><img src="https://img.shields.io/badge/Linktree-1DE9B6?style=for-the-badge&logo=linktree&logoColor=white" alt="linktree" /></a>
 </p>
 
-- ⚡ **Fun Fact:** I keep admiring my work for days after it’s fully complete, because obviously it’s a masterpiece. 😂
+<p align="center">
+    <img src="https://komarev.com/ghpvc/?username=krishnaj01&color=43cea2&style=flat-square&abbreviated=true&label=Profile+Views" alt="profile views" />
+</p>
 
-- 📫 **Reach me at:** krishnaj@iitbhilai.ac.in || krishna.jhanwar2005@gmail.com
+---
 
+## 🧑‍💻 About Me
 
-<h2>🛠️ Skills</h2>
+- 🔭 I build full-stack web apps and love experimenting with **AI / LLM tooling**
+- 📸 When I'm not coding, I'm behind a camera, see [KrishnaClicks](https://krishnaclicks.onrender.com/)
+- ⚡ **Fun fact:** I keep admiring my work for days after it's complete, because obviously it's a masterpiece 😂
+- 📫 **Reach me at:** [krishnaj@iitbhilai.ac.in](mailto:krishnaj@iitbhilai.ac.in) · [krishna.jhanwar2005@gmail.com](mailto:krishna.jhanwar2005@gmail.com)
+
+---
+
+## 🛠️ Tech Stack
+
 <h3>Languages</h3>
 <p>
     <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="c" />
@@ -110,16 +114,23 @@
     <img src="https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white" alt="adobe_photoshop" />
 </p>
 
+---
 
-<h2>📈 My GitHub Stats</h2>
+## 📈 GitHub Stats
+
 <p align="center">
-    <img src="https://github-readme-stats.shion.dev/api?username=krishnaj01&show_icons=true&theme=nord" alt="GitHub Stats" />
-    <img src="https://streak-stats.demolab.com/?user=krishnaj01&theme=nord" alt="GitHub Streak" />
+    <img height="180" src="https://github-readme-stats.shion.dev/api?username=krishnaj01&show_icons=true&hide_border=true&bg_color=0D1117&title_color=43CEA2&icon_color=43CEA2&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
+    <img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=krishnaj01&layout=compact&hide_border=true&bg_color=0D1117&title_color=43CEA2&text_color=C9D1D9&langs_count=8" alt="Top languages" />
 </p>
 
-<h2>🏆 My GitHub Trophies</h2>
 <p align="center">
-    <img src="https://trophy.benkou.dev/?username=krishnaj01&theme=onedark" alt="GitHub Trophies" />
+    <img src="https://streak-stats.demolab.com/?user=krishnaj01&background=0D1117&ring=43CEA2&fire=43CEA2&currStreakLabel=43CEA2&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D&hide_border=true" alt="GitHub streak" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+    <img src="https://github-profile-trophy-kappa.vercel.app/?username=krishnaj01&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub trophies" />
 </p>
 
 <p align="center">
