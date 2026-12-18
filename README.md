@@ -46,16 +46,16 @@
     <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="ts" />
     <img src="https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&&logo=go&logoColor=white" alt="go" />
     <img src="https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white" alt="latex" />
+    <img src="https://img.shields.io/badge/Overleaf-47A141?style=for-the-badge&logo=Overleaf&logoColor=white" alt="overleaf" />
     <img src="https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="shell script" />
     <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="php" />
 </p>
 
-<h3>Frameworks, Platforms & Libraries</h3>
+<h3>Web Development</h3>
 <p>
     <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="nodejs" />
     <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="express" />
     <img src="https://img.shields.io/badge/FastAPI-009485.svg?style=for-the-badge&logo=fastapi&logoColor=white" alt="fastapi" />
-    <img src="https://img.shields.io/badge/LangChain-1c3c3c.svg?style=for-the-badge&logo=langchain&logoColor=white" alt="langchain" />
     <img src="https://img.shields.io/badge/react.js-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="reactjs" />
     <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" alt="nextjs" />
     <img src="https://img.shields.io/badge/WXT-67D55E?style=for-the-badge&logo=wxt&logoColor=white" alt="wxt" />
@@ -77,8 +77,19 @@
     <img src="https://img.shields.io/badge/pinecone-fff?style=for-the-badge&logo=pinecone&logoColor=000" alt="pinecone" />
 </p>
 
+<h3>Data Science & Machine Learning</h3>
+<p>
+    <img src="https://img.shields.io/badge/numpy-777BB4.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="numpy" />
+    <img src="https://img.shields.io/badge/pandas-2C2D72.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=&logoColor=white" alt="matplotlib" />
+    <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=&logoColor=white" alt="seaborn" />
+    <img src="https://img.shields.io/badge/scikit_learn-F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
+    <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logo=&logoColor=white" alt="xgboost" />
+</p>
+
 <h3>Artificial Intelligence</h3>
 <p>
+    <img src="https://img.shields.io/badge/LangChain-1c3c3c.svg?style=for-the-badge&logo=langchain&logoColor=white" alt="langchain" />
     <img src="https://custom-icon-badges.demolab.com/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white" alt="chatgpt" />
     <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=fff" alt="claude" />
     <img src="https://img.shields.io/badge/Copilot-000?style=for-the-badge&logo=githubcopilot&logoColor=fff" alt="github-copilot" />
