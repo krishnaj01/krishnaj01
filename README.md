@@ -132,8 +132,8 @@
 ## 📈 GitHub Stats
 
 <p align="center">
-    <img height="180" src="https://github-readme-stats.shion.dev/api?username=krishnaj01&show_icons=true&hide_border=true&bg_color=0D1117&title_color=43CEA2&icon_color=43CEA2&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
-    <img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=krishnaj01&layout=compact&hide_border=true&bg_color=0D1117&title_color=43CEA2&text_color=C9D1D9&langs_count=8" alt="Top languages" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=krishnaj01&show_icons=true&hide_border=true&bg_color=0D1117&title_color=43CEA2&icon_color=43CEA2&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnaj01&layout=compact&hide_border=true&bg_color=0D1117&title_color=43CEA2&text_color=C9D1D9&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
